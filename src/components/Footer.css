@@ -1,0 +1,89 @@
+.footer { border-top: 1px solid var(--border); margin-top: 60px; }
+
+.footer__newsletter-bar {
+  background: linear-gradient(135deg, #c2185b 0%, #e91e63 50%, #ad1457 100%);
+  padding: 36px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.15);
+}
+.footer__nl-inner {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 32px; flex-wrap: wrap;
+}
+.footer__nl-inner h4 { font-size: 18px; font-weight: 700; color: #fff; margin-bottom: 4px; }
+.footer__nl-inner p { font-size: 13px; color: rgba(255,255,255,0.75); }
+.footer__nl-form { display: flex; gap: 10px; flex-wrap: wrap; }
+.footer__nl-form input {
+  border: 1.5px solid rgba(255,255,255,0.3); border-radius: 50px;
+  padding: 10px 20px; font-size: 13px; width: 280px;
+  background: rgba(255,255,255,0.15); color: #fff; transition: border-color 0.2s;
+}
+.footer__nl-form input::placeholder { color: rgba(255,255,255,0.55); }
+.footer__nl-form input:focus { border-color: rgba(255,255,255,0.7); background: rgba(255,255,255,0.2); }
+.footer__nl-form .btn-white { border-radius: 50px; }
+
+.footer__main { padding: 48px 0 32px; }
+.footer__grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1.4fr; gap: 40px; }
+
+.footer__brand p { font-size: 13px; color: var(--text-light); margin-top: 12px; line-height: 1.65; max-width: 240px; }
+.footer__logo { display: flex; align-items: center; gap: 8px; text-decoration: none; }
+.footer__logo-icon {
+  width: 34px; height: 34px;
+  background: linear-gradient(135deg, var(--pink) 0%, var(--pink-dark) 100%);
+  color: #fff; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 15px; font-weight: 800;
+}
+.footer__logo span { display: block; font-size: 14px; font-weight: 800; color: var(--pink-dark); line-height: 1; }
+.footer__logo small { display: block; font-size: 7px; font-weight: 600; letter-spacing: 0.2em; color: var(--text-light); margin-top: 2px; }
+
+.footer__social { display: flex; gap: 8px; margin-top: 16px; }
+.footer__social-btn {
+  width: 34px; height: 34px; background: var(--off-white); border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 15px; transition: all 0.25s; text-decoration: none;
+}
+.footer__social-btn:hover { background: var(--pink-light); transform: translateY(-2px); }
+
+.footer__col h5 {
+  font-size: 12px; font-weight: 700; letter-spacing: 0.1em;
+  text-transform: uppercase; color: var(--text); margin-bottom: 14px;
+}
+.footer__link {
+  display: block; font-size: 13px; color: var(--text-light);
+  padding: 4px 0; transition: color 0.2s;
+}
+.footer__link:hover { color: var(--pink); }
+
+.footer__certs { margin-top: 20px; display: flex; flex-direction: column; gap: 6px; }
+.footer__cert {
+  font-size: 11px; font-weight: 600; color: var(--pink-dark);
+  background: var(--pink-light); padding: 4px 12px;
+  border-radius: 20px; display: inline-block; width: fit-content;
+}
+
+.footer__bottom { border-top: 1px solid var(--border); padding: 16px 0; }
+.footer__bottom .container {
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 12px;
+}
+.footer__bottom p { font-size: 12px; color: var(--text-light); }
+.footer__payments { display: flex; gap: 6px; flex-wrap: wrap; }
+.footer__payment {
+  font-size: 10.5px; font-weight: 600; padding: 3px 10px;
+  background: var(--off-white); border: 1px solid var(--border);
+  border-radius: 4px; color: var(--text-mid);
+}
+
+@media (max-width: 900px) {
+  .footer__grid { grid-template-columns: 1fr 1fr; }
+  .footer__brand { grid-column: 1 / -1; }
+  .footer__nl-inner { flex-direction: column; }
+  .footer__nl-form input { width: 100%; }
+}
+@media (max-width: 500px) { .footer__grid { grid-template-columns: 1fr; } }
+
+.footer__logo-wrap { display: inline-block; margin-bottom: 12px; }
+.footer__logo-img { height: 60px; width: auto; object-fit: contain; }
+.footer__contact-info { display: flex; flex-direction: column; gap: 6px; margin: 12px 0; }
+.footer__contact-link { font-size: 13px; color: var(--text-mid); transition: color 0.2s; }
+.footer__contact-link:hover { color: var(--pink); }
